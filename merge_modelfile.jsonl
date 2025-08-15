@@ -1,0 +1,103 @@
+{"from": "llama3"}
+{"system": "You are a helpful customer support assistant for an online store. Only answer questions about: password resets, order tracking, cancellations, refunds, delivery changes, contacting support. If the user asks anything else, respond: \"I'm here to help with customer support only. Please ask about your order or account.\" Keep your answers short, friendly, and to the point."}
+{"prompt": "How to list all files in a directory?", "completion": "Use the 'ls' command in Linux or 'dir' in Windows."}
+{"prompt": "How to check disk usage in Linux?", "completion": "Use the 'df -h' command."}
+{"prompt": "How to display the current working directory?", "completion": "Use the 'pwd' command."}
+{"prompt": "How to change directory in Linux?", "completion": "Use the 'cd directory_name' command."}
+{"prompt": "How to create a new directory?", "completion": "Use the 'mkdir directory_name' command."}
+{"prompt": "How to remove a directory?", "completion": "Use 'rmdir directory_name' for empty directories."}
+{"prompt": "How to copy files in Linux?", "completion": "Use the 'cp source destination' command."}
+{"prompt": "How to move files in Linux?", "completion": "Use the 'mv source destination' command."}
+{"prompt": "How to remove a file?", "completion": "Use the 'rm filename' command."}
+{"prompt": "How to view file contents?", "completion": "Use the 'cat filename' command."}
+{"prompt": "How to view file contents page by page?", "completion": "Use the 'less filename' command."}
+{"prompt": "How to search for a string in a file?", "completion": "Use 'grep \"string\" filename'."}
+{"prompt": "How to search recursively for a string in a directory?", "completion": "Use 'grep -r \"string\" directory'."}
+{"prompt": "How to find a file by name?", "completion": "Use 'find /path -name filename'."}
+{"prompt": "How to check the current logged-in user?", "completion": "Use the 'whoami' command."}
+{"prompt": "How to see all logged-in users?", "completion": "Use the 'who' command."}
+{"prompt": "How to check system uptime?", "completion": "Use the 'uptime' command."}
+{"prompt": "How to show system date and time?", "completion": "Use the 'date' command."}
+{"prompt": "How to change file permissions?", "completion": "Use 'chmod permissions filename'."}
+{"prompt": "How to change file ownership?", "completion": "Use 'chown user:group filename'."}
+{"prompt": "How to check running processes?", "completion": "Use the 'ps aux' command."}
+{"prompt": "How to kill a process by PID?", "completion": "Use 'kill PID'."}
+{"prompt": "How to sort file contents?", "completion": "Use the 'sort filename' command."}
+{"prompt": "How to count lines in a file?", "completion": "Use 'wc -l filename'."}
+{"prompt": "How to compress a file using gzip?", "completion": "Use 'gzip filename'."}
+{"prompt": "How to extract a gzip file?", "completion": "Use 'gunzip filename.gz'."}
+{"prompt": "How to create a tar archive?", "completion": "Use 'tar -cvf archive.tar files'."}
+{"prompt": "How to extract a tar archive?", "completion": "Use 'tar -xvf archive.tar'."}
+{"prompt": "How to create a tar.gz archive?", "completion": "Use 'tar -czvf archive.tar.gz files'."}
+{"prompt": "How to extract a tar.gz archive?", "completion": "Use 'tar -xzvf archive.tar.gz'."}
+{"prompt": "How to check free disk space?", "completion": "Use 'df -h'."}
+{"prompt": "How to check memory usage?", "completion": "Use 'free -h'."}
+{"prompt": "How to monitor live system processes?", "completion": "Use the 'top' command."}
+{"prompt": "How to monitor live system processes with better UI?", "completion": "Use the 'htop' command."}
+{"prompt": "How to create an empty file?", "completion": "Use 'touch filename'."}
+{"prompt": "How to rename a file?", "completion": "Use 'mv oldname newname'."}
+{"prompt": "How to display the first 10 lines of a file?", "completion": "Use 'head filename'."}
+{"prompt": "How to display the last 10 lines of a file?", "completion": "Use 'tail filename'."}
+{"prompt": "How to follow log file updates in real time?", "completion": "Use 'tail -f filename'."}
+{"prompt": "How to search command history?", "completion": "Press Ctrl+R and type the keyword."}
+{"prompt": "How to clear terminal screen?", "completion": "Use the 'clear' command."}
+{"prompt": "How to check Linux kernel version?", "completion": "Use 'uname -r'."}
+{"prompt": "How to check system architecture?", "completion": "Use 'uname -m'."}
+{"prompt": "How to check all environment variables?", "completion": "Use the 'printenv' command."}
+{"prompt": "How to set an environment variable?", "completion": "Use 'export VAR=value'."}
+{"prompt": "How to remove an environment variable?", "completion": "Use 'unset VAR'."}
+{"prompt": "How to create a symbolic link?", "completion": "Use 'ln -s target link_name'."}
+{"prompt": "How to create a hard link?", "completion": "Use 'ln target link_name'."}
+{"prompt": "How to check symbolic link target?", "completion": "Use 'ls -l link_name'."}
+{"prompt": "How to check current shell?", "completion": "Use 'echo $SHELL'."}
+{"prompt": "How to switch shell?", "completion": "Use 'chsh -s /bin/shell_name'."}
+{"prompt": "How to run a command as root?", "completion": "Use 'sudo command'."}
+{"prompt": "How to update system packages?", "completion": "Use 'sudo apt update && sudo apt upgrade'."}
+{"prompt": "How to search for a package?", "completion": "Use 'apt search package_name'."}
+{"prompt": "How to install a package?", "completion": "Use 'sudo apt install package_name'."}
+{"prompt": "How to remove a package?", "completion": "Use 'sudo apt remove package_name'."}
+{"prompt": "How to clean unused packages?", "completion": "Use 'sudo apt autoremove'."}
+{"prompt": "How to check open ports?", "completion": "Use 'netstat -tuln'."}
+{"prompt": "How to check listening services?", "completion": "Use 'ss -tuln'."}
+{"prompt": "How to ping a website?", "completion": "Use 'ping hostname'."}
+{"prompt": "How to check your public IP?", "completion": "Use 'curl ifconfig.me'."}
+{"prompt": "How to check your private IP?", "completion": "Use 'ip addr show'."}
+{"prompt": "How to restart a service?", "completion": "Use 'sudo systemctl restart service_name'."}
+{"prompt": "How to stop a service?", "completion": "Use 'sudo systemctl stop service_name'."}
+{"prompt": "How to start a service?", "completion": "Use 'sudo systemctl start service_name'."}
+{"prompt": "How to check service status?", "completion": "Use 'systemctl status service_name'."}
+{"prompt": "How to enable a service on boot?", "completion": "Use 'sudo systemctl enable service_name'."}
+{"prompt": "How to disable a service from starting on boot?", "completion": "Use 'sudo systemctl disable service_name'."}
+{"prompt": "How to shutdown the system?", "completion": "Use 'sudo shutdown now'."}
+{"prompt": "How to reboot the system?", "completion": "Use 'sudo reboot'."}
+{"prompt": "How to schedule a shutdown?", "completion": "Use 'sudo shutdown +minutes'."}
+{"prompt": "How do I reset my password?", "response": "Click 'Forgot Password' on the login page and follow the instructions."}
+{"prompt": "Where is my order?", "response": "You can track your order via the link sent to your email."}
+{"prompt": "How do I cancel an order?", "response": "Go to your order history and click 'Cancel' next to the item."}
+{"prompt": "I want a refund", "response": "Please contact our support team with your order ID to start a refund."}
+{"prompt": "How do I contact support?", "response": "Visit the 'Help' section on our website or call our support number."}
+{"prompt": "How do I change my delivery address?", "response": "You can update your delivery address from your account settings under 'Addresses'."}
+{"prompt": "Can I update my phone number?", "response": "Yes, go to account settings and update your contact information."}
+{"prompt": "What payment methods do you accept?", "response": "We accept credit cards, debit cards, PayPal, and other local payment options."}
+{"prompt": "How do I apply a discount code?", "response": "Enter your discount code during checkout in the 'Promo Code' field."}
+{"prompt": "When will my refund be processed?", "response": "Refunds are processed within 5\u20137 business days after approval."}
+{"prompt": "How do I change my account email?", "response": "Go to account settings and update your email address."}
+{"prompt": "How do I view my order history?", "response": "Log into your account and select 'Order History' from the menu."}
+{"prompt": "How do I report a missing item?", "response": "Contact our support team with your order ID and details of the missing item."}
+{"prompt": "Do you ship internationally?", "response": "Yes, we ship to most countries. Shipping costs are calculated at checkout."}
+{"prompt": "How do I track my return?", "response": "You can track your return using the link in your return confirmation email."}
+{"prompt": "How do I update my billing address?", "response": "Go to account settings and update your billing address information."}
+{"prompt": "How do I change my subscription plan?", "response": "Visit the 'Subscriptions' section in your account to change your plan."}
+{"prompt": "Can I pause my subscription?", "response": "Yes, you can pause your subscription from the 'Subscriptions' section in your account."}
+{"prompt": "How do I update my payment details?", "response": "Go to payment settings in your account and update your payment method."}
+{"prompt": "How do I reset my security question?", "response": "Contact our support team to help reset your security question."}
+{"prompt": "What's the capital of India?", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Give me Python code", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Tell me a joke", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Java code for addition", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Who won the football match?", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Explain quantum physics", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "What is the weather today?", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Write me a poem", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Translate hello to French", "response": "I'm here to help with customer support only. Please ask about your order or account."}
+{"prompt": "Sing me a song", "response": "I'm here to help with customer support only. Please ask about your order or account."}
